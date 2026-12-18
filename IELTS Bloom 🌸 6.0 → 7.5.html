@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IELTS Bloom 🌸 6.0 → 7.5</title>
+<meta name="claude:search" content="Website học IELTS tông hồng phấn với hoa văn dễ thương. Có đồng hồ đếm giờ, đủ 4 kỹ năng Listening, Reading, Writing, Speaking với AI giải thích chi tiết lỗi sai, test đầu vào ước lượng band và thời gian đạt mục tiêu, bốc đề bằng túi mù, Speaking nói trực tiếp bằng giọng và nghe câu trả lời mẫu giọng Anh, Mỹ, Úc, và từ vựng từ dễ đến khó gồm họ từ theo từ loại, idioms, câu hay dùng và bài kiểm tra từ vựng, cùng gợi ý ý tưởng khi không biết nói gì. Dành cho người từ band 6.0 muốn lên 7.5.">
+<style>
+:root{--bg:#fff0f6;--card:#fff;--ink:#5a2a41;--mut:#a06a85;--pk:#ff8fb8;--pk2:#ffd1e3;--line:#ffd6e6;--acc:#e8559a;--on:#fff;
+--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg fill='%23ffb8d3' opacity='.5'%3E%3Ccircle cx='22' cy='12' r='5'/%3E%3Ccircle cx='29' cy='17' r='5'/%3E%3Ccircle cx='26' cy='25' r='5'/%3E%3Ccircle cx='18' cy='25' r='5'/%3E%3Ccircle cx='15' cy='17' r='5'/%3E%3C/g%3E%3Ccircle cx='22' cy='19' r='3' fill='%23ffe08a'/%3E%3Cpath d='M68 58l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23ffa6c6' opacity='.6'/%3E%3C/svg%3E");color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1620;--card:#3a2030;--ink:#ffe3ef;--mut:#d9a3bc;--pk:#ff7fae;--pk2:#5a3248;--line:#5a3248;--acc:#ff8fbf;--on:#2a1620;
+--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg fill='%23ff8fbf' opacity='.18'%3E%3Ccircle cx='22' cy='12' r='5'/%3E%3Ccircle cx='29' cy='17' r='5'/%3E%3Ccircle cx='26' cy='25' r='5'/%3E%3Ccircle cx='18' cy='25' r='5'/%3E%3Ccircle cx='15' cy='17' r='5'/%3E%3C/g%3E%3Ccircle cx='22' cy='19' r='3' fill='%23ffe08a' opacity='.5'/%3E%3C/svg%3E");color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2a1620;--card:#3a2030;--ink:#ffe3ef;--mut:#d9a3bc;--pk:#ff7fae;--pk2:#5a3248;--line:#5a3248;--acc:#ff8fbf;--on:#2a1620;color-scheme:dark}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg) var(--pat);color:var(--ink);font:16px/1.55 "Nunito","Quicksand",system-ui,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:14px}
+header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}
+h1{margin:0;font-size:1.6rem;color:var(--acc)}
+.goal{background:var(--card);border:2px dashed var(--pk);border-radius:999px;padding:4px 14px;font-weight:800}
+#chip{background:var(--pk);color:var(--on);border:0;border-radius:999px;padding:6px 14px;font-weight:800;cursor:pointer;font-size:1rem}
+nav{display:flex;gap:8px;overflow-x:auto;padding:12px 0}
+nav button,.btn,.chipb{border:2px solid var(--pk);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;font:inherit;font-weight:800;cursor:pointer;white-space:nowrap}
+nav button.on,.btn.main,.chipb.on{background:var(--pk);color:var(--on)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:16px;margin:12px 0;box-shadow:0 6px 0 var(--pk2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+section{display:none}section.on{display:block}
+h2,h3{margin:.2em 0 .5em;color:var(--acc)}
+textarea,select,input{width:100%;border:2px solid var(--line);border-radius:14px;padding:10px;background:var(--bg);color:var(--ink);font:inherit}
+textarea{min-height:230px;resize:vertical}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.row>select,.row>input{width:auto;flex:1;min-width:140px}
+.mut{color:var(--mut);font-size:.9rem}
+.bar{height:16px;background:var(--pk2);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:40%;background:linear-gradient(90deg,var(--pk),var(--acc))}
+#big{font-size:clamp(3.2rem,16vw,6rem);font-weight:900;text-align:center;color:var(--acc);letter-spacing:2px}
+.out h4{margin:1em 0 .3em;color:var(--acc);font-size:1.05rem}.out li{margin-left:20px}.out p{margin:.3em 0}
+.band{display:inline-block;background:var(--pk);color:var(--on);border-radius:18px;padding:6px 20px;font-size:1.6rem;font-weight:900}
+.tag{display:inline-block;border-radius:8px;padding:0 8px;margin-right:6px;font-size:.8rem;font-weight:800;color:var(--on)}
+.n{background:#e8559a}.v{background:#9b6bd6}.adj{background:#3aa6a0}.adv{background:#e59a2f}
+.w{display:flex;justify-content:space-between;gap:8px}.w b{font-size:1.2rem}
+.hi{outline:3px solid var(--pk);border-radius:6px}
+.learned{opacity:.55}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>🌸 IELTS Bloom</h1><span class="goal">6.0 → 7.5 🎯</span><button id="chip" title="Mở đồng hồ">⏱ 40:00</button></header>
+<nav id="nav"><button data-t="home" class="on">🏠 Lộ trình</button><button data-t="placement">🧭 Test đầu vào</button><button data-t="timer">⏱ Đồng hồ</button><button data-t="writing">✍️ Writing</button><button data-t="listening">🎧 Listening</button><button data-t="reading">📖 Reading</button><button data-t="speaking">🎤 Speaking</button><button data-t="vocab">📚 Từ vựng</button></nav>
+
+<section id="home" class="on">
+<div class="card"><h2>Chào bạn, hôm nay học gì nè? 💕</h2>
+<p>Trình độ đầu vào <b>6.0</b> – mục tiêu <b>7.5</b>: cần tăng <b>1.5 band</b>, thường mất khoảng 4–6 tháng nếu học đều.</p>
+<div class="bar"><i style="width:40%"></i></div><p class="mut">Mỗi lần AI chấm sẽ được lưu ở dưới để bạn theo dõi tiến bộ.</p></div>
+<div class="grid">
+<div class="card"><h3>✍️ Writing</h3><p>Từ 6 lên 7.5: lập luận có chiều sâu, từ vựng ít lặp, câu phức chính xác. Viết 3–4 bài/tuần và nhờ AI chữa chi tiết.</p></div>
+<div class="card"><h3>🎤 Speaking</h3><p>Mở rộng ý bằng lý do + ví dụ, giảm ngập ngừng, dùng idiom tự nhiên. Luyện Part 2 mỗi ngày 2 phút.</p></div>
+<div class="card"><h3>📚 Từ vựng</h3><p>Học theo họ từ (n/v/adj/adv) để đổi cấu trúc câu linh hoạt, ăn điểm Lexical Resource và Grammar.</p></div>
+</div>
+<div class="card"><h3>📈 Lịch sử chấm bài</h3><div id="hist" class="mut">Chưa có bài nào. Vào Writing hoặc Speaking để thử nhé!</div></div>
+</section>
+
+<section id="timer">
+<div class="card"><h2>⏱ Đồng hồ đếm giờ</h2><div id="big">40:00</div><p id="tl" class="mut" style="text-align:center">Writing Task 2 – 40 phút</p>
+<div class="row" style="justify-content:center"><button class="btn main" id="go">▶ Bắt đầu</button><button class="btn" id="rs">↺ Đặt lại</button></div>
+<div class="row" style="justify-content:center" id="pre"></div>
+<div class="row"><input id="cm" type="number" min="1" max="180" placeholder="Số phút tuỳ chọn"><button class="btn" id="cs">Đặt giờ</button></div></div>
+</section>
+
+<section id="writing">
+<div class="card"><h2>✍️ Writing – AI chấm chữa</h2>
+<div class="row"><select id="wq"></select><button class="btn" id="w40">⏱ 40 phút</button><button class="btn" id="w20">⏱ 20 phút</button></div>
+<textarea id="wp" style="min-height:90px"></textarea>
+<p class="mut">Bài làm của bạn (có thể sửa đề phía trên thành đề bạn đang luyện):</p>
+<textarea id="wt" placeholder="Viết bài của bạn ở đây..."></textarea>
+<div class="row"><span class="mut" id="wc">0 từ</span><button class="btn main" id="wgo">🌸 Chấm & chữa chi tiết</button></div>
+<div class="out" id="wo"></div></div>
+</section>
+
+<section id="speaking">
+<div class="card"><h2>🎤 Speaking – AI chấm chữa</h2>
+<div class="row"><select id="sp"><option value="Part 1">Part 1</option><option value="Part 2">Part 2</option><option value="Part 3">Part 3</option></select><button class="btn" id="sn">🎲 Câu hỏi mới</button><button class="btn" id="s1">⏱ Chuẩn bị 1 phút</button><button class="btn" id="s2">⏱ Nói 2 phút</button></div>
+<div class="card" id="sq" style="background:var(--bg);white-space:pre-line"></div>
+<div class="row"><button class="btn" id="mic">🎙 Nói để ghi lại</button><span class="mut" id="ms">Hoặc gõ/dán bản ghi lời nói của bạn bên dưới.</span></div>
+<textarea id="st" placeholder="Bản ghi câu trả lời của bạn..."></textarea>
+<div class="row"><span class="mut" id="sc">0 từ</span><button class="btn main" id="sgo">🌸 Chấm & chữa chi tiết</button></div>
+<p class="mut">Lưu ý: AI chấm dựa trên văn bản nên phần Pronunciation chỉ là ước lượng và gợi ý cho người Việt.</p>
+<div class="out" id="so"></div></div>
+</section>
+
+<section id="placement"><div class="card"><h2>🧭 Test đầu vào</h2><p>Khoảng 25 phút gồm Listening, Reading, Writing và Speaking mini. Xong bạn sẽ biết band hiện tại, kỹ năng cần ưu tiên và thời gian dự kiến để đạt mục tiêu.</p><div class="row"><label class="mut">Band mong muốn:</label><select id="ptg"><option>6.0</option><option>6.5</option><option>7.0</option><option selected>7.5</option><option>8.0</option><option>8.5</option><option>9.0</option></select><label class="mut">Giờ học mỗi tuần:</label><select id="phr"><option value="5">5 giờ</option><option value="10" selected>10 giờ</option><option value="15">15 giờ</option><option value="20">20 giờ</option><option value="30">30 giờ</option></select></div></div>
+<div class="card"><h3>🎧 Phần 1 · Listening</h3><div class="row"><button class="btn main" id="pl">▶ Nghe</button><span class="mut">Nghe tối đa 2 lần như thi thật</span></div></div><div id="plq"></div>
+<div class="card"><h3>📖 Phần 2 · Reading</h3><div id="prp"></div></div><div id="prq"></div>
+<div class="card"><h3>✍️ Phần 3 · Writing</h3><p id="pwq"></p><textarea id="pw" placeholder="Viết 150–200 từ..."></textarea><div class="mut" id="pwc">0 từ</div></div>
+<div class="card"><h3>🎤 Phần 4 · Speaking</h3><p id="psq"></p><div class="row"><button class="btn" id="psr">🔊 Giám khảo đọc</button><button class="btn main" id="pmic">🎙 Nói</button></div><textarea id="ps" style="min-height:120px" placeholder="Bản ghi lời nói của bạn (nói bằng mic hoặc gõ)..."></textarea></div>
+<div class="card" style="text-align:center"><button class="btn main" id="pgo" style="font-size:1.2rem">🌸 Nộp bài &amp; xem kết quả</button></div><div id="pres"></div></section>
+<section id="listening"><div class="card"><h2>🎧 Listening · Section 1</h2><p class="mut">Thư viện thành phố: điền form và chọn đáp án. Audio là giọng đọc tự động của trình duyệt (2 giọng A và B), nghe được nhiều lần.</p><div class="row"><button class="btn main" id="lp">▶ Nghe</button><button class="btn" id="lpa">⏸ Dừng / tiếp tục</button><select id="lrate"><option value=".8">Chậm</option><option value="1" selected>Bình thường</option><option value="1.15">Nhanh</option></select><span class="mut" id="ln"></span></div></div><div id="lq"></div><div class="card" id="lt" hidden></div></section>
+<section id="reading"><div class="card"><h2>📖 Reading · Urban green space</h2><div class="row"><span class="mut">Gợi ý làm trong 9 phút</span><button class="btn" id="r9">⏱ 9 phút</button></div><div id="rp"></div></div><div id="rq"></div></section>
+<section id="vocab">
+<div class="card"><h2>📚 Từ vựng theo từ loại</h2>
+<div class="row"><input id="vs" placeholder="Tìm từ..."><select id="vt"></select></div>
+<div class="row" id="vp"></div></div>
+<div id="vl"></div>
+</section>
+</div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function show(t){$$("section").forEach(s=>s.classList.toggle("on",s.id===t));$$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));scrollTo(0,0)}
+$("#nav").onclick=e=>{if(e.target.dataset.t)show(e.target.dataset.t)};$("#chip").onclick=()=>show("timer");
+
+/* TIMER */
+let left=2400,run=false,iv=null;
+const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
+function draw(){$("#big").textContent=fmt(left);$("#chip").textContent=(run?"▶ ":"⏱ ")+fmt(left);$("#go").textContent=run?"⏸ Tạm dừng":"▶ Bắt đầu"}
+function setT(m,l,start){clearInterval(iv);run=false;left=Math.round(m*60);$("#tl").textContent=l;draw();if(start)toggle()}
+function beep(){try{const a=new AudioContext();[0,.3,.6].forEach(d=>{const o=a.createOscillator();o.connect(a.destination);o.frequency.value=880;o.start(a.currentTime+d);o.stop(a.currentTime+d+.18)})}catch(e){}}
+function toggle(){if(run){clearInterval(iv);run=false}else{if(left<=0)return;run=true;iv=setInterval(()=>{left--;if(left<=0){left=0;clearInterval(iv);run=false;beep();$("#tl").textContent="Hết giờ rồi! 🎉"}draw()},1000)}draw()}
+$("#go").onclick=toggle;$("#rs").onclick=()=>setT(40,"Writing Task 2 – 40 phút");
+[["Task 1 · 20'",20],["Task 2 · 40'",40],["Writing 60'",60],["Chuẩn bị Part 2 · 1'",1],["Nói Part 2 · 2'",2],["Pomodoro 25'",25],["Nghỉ 5'",5]].forEach(([n,m])=>{const b=document.createElement("button");b.className="chipb";b.textContent=n;b.onclick=()=>setT(m,n);$("#pre").append(b)});
+$("#cs").onclick=()=>{const m=+$("#cm").value;if(m>0)setT(m,"Tuỳ chọn – "+m+" phút")};
+$("#w40").onclick=()=>{setT(40,"Writing Task 2 – 40 phút",true)};$("#w20").onclick=()=>{setT(20,"Writing Task 1 – 20 phút",true)};
+$("#s1").onclick=()=>{setT(1,"Chuẩn bị Part 2 – 1 phút",true)};$("#s2").onclick=()=>{setT(2,"Nói Part 2 – 2 phút",true)};
+
+/* AI */
+function md(t){return esc(t).split("\n").map(l=>/^##\s/.test(l)?"<h4>"+l.slice(3)+"</h4>":/^\s*[-•]\s/.test(l)?"<li>"+l.replace(/^\s*[-•]\s/,"")+"</li>":l.trim()?"<p>"+l+"</p>":"").join("").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}
+async function grade(kind,prompt,out,btn){
+ out.innerHTML="<p class='mut'>🌸 Đang chấm, chờ mình một chút nhé...</p>";btn.disabled=true;
+ try{const sample=await claude.use("sample");
+  if(!sample){out.innerHTML="<p>Chức năng AI cần mở trang này trong claude.ai và đồng ý cấp quyền.</p>";return}
+  const r=await sample(prompt,{modelTier:"complex",cache:false,onText:({text})=>render(text)});render(r.text);deep(out,r.text);if(kind==="Speaking")model(out);
+  const m=r.text.match(/BAND_TONG:\s*([\d.]+)/);if(m){const h=store.get("ib_h",[]);h.unshift({k:kind,b:m[1],d:new Date().toLocaleDateString("vi-VN")});store.set("ib_h",h.slice(0,12));hist()}
+ }catch(e){out.innerHTML="<p>Chưa chấm được ("+esc(e.code||"lỗi")+"). Bạn thử lại sau nhé.</p>"}finally{btn.disabled=false}
+ function render(t){const m=t.match(/BAND_TONG:\s*([\d.]+)/);out.innerHTML=(m?"<div class='band'>Band "+esc(m[1])+"</div>":"")+md(t.replace(/BAND_TONG:.*\n?/,""))}
+}
+function hist(){const h=store.get("ib_h",[]);if(h.length)$("#hist").innerHTML=h.map(x=>"<div>"+esc(x.d)+" · "+esc(x.k)+" · <b>Band "+esc(x.b)+"</b></div>").join("")}
+const words=s=>(s.trim().match(/\S+/g)||[]).length;
+
+/* WRITING */
+const WQ=[["Task 2 · Công nghệ & trẻ em","Task 2: Some people think children should start using technology at a very young age, while others believe it is harmful. Discuss both views and give your own opinion."],["Task 2 · Môi trường","Task 2: Environmental problems are too big for individuals to solve, so governments and companies should take responsibility. To what extent do you agree or disagree?"],["Task 2 · Giáo dục","Task 2: Some argue that university education should be free for everyone. What are the advantages and disadvantages of this?"],["Task 1 · Biểu đồ đường","Task 1: The line graph shows the percentage of households with internet access in three countries (A, B, C) from 2000 to 2020. A rose from 10% to 90%, B from 5% to 60%, C from 20% to 75%. Summarise the information and make comparisons where relevant."]];
+WQ.forEach(([n,q],i)=>$("#wq").add(new Option(n,i)));
+$("#wq").onchange=()=>{$("#wp").value=WQ[$("#wq").value][1]};$("#wp").value=WQ[0][1];
+$("#wt").oninput=()=>{$("#wc").textContent=words($("#wt").value)+" từ"};
+$("#wgo").onclick=()=>{const e=$("#wt").value;if(words(e)<30){$("#wo").innerHTML="<p>Bạn viết thêm chút nữa (ít nhất 30 từ) để mình chấm nhé 🌷</p>";return}
+ grade("Writing",`Bạn là giám khảo IELTS Writing giàu kinh nghiệm, chấm đúng band descriptors chính thức, nghiêm túc và không nâng điểm. Học viên là người Việt, hiện band 6.0, mục tiêu 7.5.
+ĐỀ: ${$("#wp").value}
+BÀI LÀM (${words(e)} từ):
+${e}
+
+Trả lời bằng tiếng Việt (câu ví dụ và câu sửa giữ tiếng Anh), đúng định dạng sau:
+BAND_TONG: x.x
+## Điểm từng tiêu chí
+(Task Achievement/Response, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy: mỗi tiêu chí có điểm và 2-3 câu nhận xét kèm dẫn chứng từ bài)
+## Lỗi cần sửa
+(ít nhất 8 lỗi: câu gốc → câu sửa → loại lỗi và giải thích ngắn)
+## Nâng cấp từ vựng và cấu trúc lên 7.5
+(các cụm từ, collocation, câu phức nên thay, kèm ví dụ)
+## Điểm mạnh
+## Viết lại một đoạn thân bài ở mức 7.5
+## 3 việc cần làm tuần này
+Nếu thiếu số từ (Task 1 dưới 150, Task 2 dưới 250) hãy nêu rõ ảnh hưởng đến điểm.`,$("#wo"),$("#wgo"))};
+
+/* SPEAKING */
+const SQ={"Part 1":["Do you work or study? Why did you choose it?","What do you usually do in your free time?","Tell me about your hometown. Has it changed recently?","How often do you use social media, and why?","Do you prefer eating at home or in restaurants?"],
+"Part 2":["Describe a skill you learned that was useful.\nYou should say:\n- what the skill is\n- when and how you learned it\n- who taught you\n- and explain why it was useful.","Describe a place in your city where you like to relax.\nYou should say:\n- where it is\n- what you do there\n- who you go with\n- and explain why you like it.","Describe a time you helped someone.\nYou should say:\n- who you helped\n- what you did\n- why they needed help\n- and how you felt afterwards."],
+"Part 3":["Why do some people find it hard to learn new skills as adults?","How might technology change the way people learn in the future?","Do you think governments should invest more in public spaces? Why?","What qualities make someone a good teacher?"]};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+function newQ(){$("#sq").textContent=pick(SQ[$("#sp").value])}
+$("#sn").onclick=newQ;$("#sp").onchange=newQ;newQ();
+$("#st").oninput=()=>{$("#sc").textContent=words($("#st").value)+" từ"};
+$("#sgo").onclick=()=>{const e=$("#st").value;if(words(e)<15){$("#so").innerHTML="<p>Hãy nói hoặc gõ câu trả lời dài hơn một chút nhé 🌷</p>";return}
+ grade("Speaking",`Bạn là giám khảo IELTS Speaking giàu kinh nghiệm, chấm theo band descriptors chính thức, nghiêm túc và không nâng điểm. Học viên là người Việt, hiện band 6.0, mục tiêu 7.5.
+PHẦN THI: ${$("#sp").value}
+CÂU HỎI: ${$("#sq").textContent}
+BẢN GHI LỜI NÓI (có thể chứa từ đệm và ngập ngừng, hãy dựa vào đó để đánh giá độ trôi chảy):
+${e}
+
+Trả lời bằng tiếng Việt (câu ví dụ và câu sửa giữ tiếng Anh), đúng định dạng sau:
+BAND_TONG: x.x
+## Điểm từng tiêu chí
+(Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation: mỗi tiêu chí có điểm và nhận xét kèm dẫn chứng. Với Pronunciation hãy nói rõ chỉ ước lượng từ văn bản và nêu lỗi thường gặp của người Việt như âm cuối, trọng âm, ngữ điệu)
+## Lỗi cần sửa
+(ít nhất 6 lỗi: câu gốc → câu sửa → giải thích)
+## Cách mở rộng ý
+(cách thêm lý do, ví dụ, so sánh để đạt 7.5)
+## Từ vựng, idiom và linking words nên dùng
+## Câu trả lời mẫu band 7.5
+## 3 việc cần luyện tuần này`,$("#so"),$("#sgo"))};
+(async()=>{try{const d=await claude.use("dictation");if(!d){$("#mic").hidden=true;return}
+ let on=false;d.onFinal(({text})=>{const t=window.dtar||$("#st");t.value+=((t.value&&" ")+text);t.oninput&&t.oninput()});
+ d.onState(({state})=>{on=state==="listening";$("#mic").textContent=on?"⏹ Dừng":"🎙 Nói để ghi lại";$("#ms").textContent=on?"Đang nghe tiếng Anh của bạn...":"Hoặc gõ/dán bản ghi lời nói của bạn bên dưới."});
+ $("#mic").onclick=()=>{window.dtar=null;on?d.stop():d.start().catch(()=>{})}}catch(e){$("#mic").hidden=true}})();
+
+/* AI giải thích sâu */
+async function ask(p,el,btn){el.innerHTML="<p class='mut'>🌸 Đang phân tích chi tiết...</p>";btn.disabled=true;try{const s=await claude.use("sample");if(!s){el.innerHTML="<p>Chức năng AI cần mở trang trong claude.ai.</p>";return}const r=await s(p,{modelTier:"complex",cache:false,onText:({text})=>{el.innerHTML=md(text)}});el.innerHTML=md(r.text)}catch(e){el.innerHTML="<p>Chưa phân tích được, bạn thử lại nhé.</p>"}finally{btn.disabled=false}}
+function deep(out,text){const b=document.createElement("button"),d=document.createElement("div");b.className="btn main";b.textContent="🔍 Giải thích sâu từng lỗi + bài tập";d.className="out";out.append(b,d);b.onclick=()=>ask(`Dưới đây là kết quả chấm bài IELTS của một học viên Việt (6.0 → 7.5). Hãy giải thích CHI TIẾT từng lỗi đã nêu, bằng tiếng Việt (ví dụ giữ tiếng Anh). Với mỗi lỗi dùng mẫu: ## Lỗi N: câu gốc; - Vì sao sai (quy tắc ngữ pháp/từ vựng/mạch lạc); - Câu sửa; - 2 ví dụ đúng khác; - Mẹo nhớ cho người Việt. Cuối cùng: ## Nhóm lỗi lặp lại của bạn và ## Mini quiz 5 câu kèm đáp án.\n\n${text}`,d,b)}
+
+/* LISTENING & READING */
+const norm=s=>s.toLowerCase().replace(/[£\s.,:\-]/g,"");
+function mkQuiz(id,Q,kind,ctx,done){const R=$("#"+id);
+ R.innerHTML=Q.map((x,i)=>`<div class="card"><b>${i+1}. ${esc(x.q)}</b><div class="row">${x.t==="gap"?`<input data-i="${i}" placeholder="Đáp án...">`:`<select data-i="${i}"><option value="">— chọn —</option>${(x.t==="tfng"?["True","False","Not Given"]:x.o.map((o,j)=>String.fromCharCode(65+j))).map((v,j)=>`<option value="${v}">${esc(x.t==="tfng"?v:v+". "+x.o[j])}</option>`).join("")}</select>`}</div><div data-f="${i}"></div></div>`).join("")+`<div class="row"><button class="btn main" data-sub>✅ Nộp bài</button><span class="mut" data-sc></span></div><div class="out" data-ai></div>`;
+ R.onclick=e=>{if(!e.target.matches("[data-sub]"))return;const W=[];let ok=0;
+  Q.forEach((x,i)=>{const el=R.querySelector(`[data-i="${i}"]`),v=el.value.trim(),right=x.t==="gap"?x.a.map(norm).includes(norm(v)):v===x.a,cor=x.t==="gap"?x.a[0]:x.t==="mcq"?x.a+". "+x.o[x.a.charCodeAt(0)-65]:x.a;
+   if(right)ok++;else W.push(`Câu ${i+1}: ${x.q} | Bạn chọn: ${v||"(bỏ trống)"} | Đáp án: ${cor} | Ghi chú: ${x.ex}`);
+   el.closest(".card").style.borderColor=right?"#4caf7d":"#e8556a";
+   R.querySelector(`[data-f="${i}"]`).innerHTML=(right?"<p>✅ Đúng</p>":`<p>❌ Bạn chọn: ${esc(v||"(bỏ trống)")} · Đáp án: <b>${esc(cor)}</b></p>`)+`<p class="mut">💡 ${esc(x.ex)}</p>`});
+  R.querySelector("[data-sc]").textContent=`Điểm: ${ok}/${Q.length}`;
+  const A=R.querySelector("[data-ai]");A.innerHTML="";const b=document.createElement("button"),d=document.createElement("div");b.className="btn main";b.textContent="🔍 AI giải thích sâu lỗi sai";d.className="out";A.append(b,d);
+  b.onclick=()=>ask(`Bạn là giáo viên IELTS ${kind}. Học viên Việt (6.0 → 7.5) vừa làm bài, đúng ${ok}/${Q.length}. Hãy phân tích bằng tiếng Việt, chi tiết.\n${W.length?"Các câu sai:\n"+W.join("\n"):"Học viên đúng hết: hãy khen và đưa mẹo nâng cao để lên 7.5."}\n\nNGỮ LIỆU:\n${ctx()}\n\nVới mỗi câu sai dùng mẫu: ## Câu N; - Nguyên nhân sai (đọc/nghe nhầm, bẫy paraphrase, nhầm False/Not Given, bẫy số liệu...); - Đáp án nằm ở đâu trong ngữ liệu (trích ngắn); - Vì sao các đáp án gây nhiễu bị loại; - Cách tránh lần sau. Kết thúc bằng: ## Điểm yếu của bạn, ## 3 mẹo cho dạng bài này, ## Kế hoạch luyện 3 ngày.`,d,b);
+  done&&done()}}
+const RP=["Cities have long been associated with concrete, noise and congestion, yet over the past two decades many planners have rediscovered the value of green space. Parks, rooftop gardens and tree-lined streets do more than make a city look attractive. Research in several countries suggests that residents who live within a ten-minute walk of a park report lower stress levels and exercise more regularly than those who do not. Green areas also reduce the “heat island” effect, in which dense buildings trap heat and raise local temperatures by several degrees during summer.","However, creating new parks is not always straightforward. Land in city centres is extremely expensive, and developers often argue that housing is a more urgent priority. Some councils have therefore turned to smaller solutions, such as converting unused car parks or building vertical gardens on office walls. Critics point out that these projects can be costly to maintain, and that wealthier districts tend to benefit first. A recent survey found that only a third of low-income neighbourhoods had a park within walking distance, compared with nearly two thirds of high-income ones. Supporters, however, believe that careful planning and community involvement can spread the benefits more fairly."];
+$("#rp").innerHTML=RP.map(p=>"<p>"+esc(p)+"</p>").join("");$("#r9").onclick=()=>setT(9,"Reading – 9 phút",true);
+mkQuiz("rq",[
+{t:"tfng",q:"Residents who live near a park tend to feel less stressed.",a:"True",ex:"Đoạn 1: người sống trong 10 phút đi bộ tới công viên “report lower stress levels” → khớp ý nên là True."},
+{t:"tfng",q:"Trees and parks cut summer city temperatures by five degrees.",a:"Not Given",ex:"Bài chỉ nói cây xanh giảm hiệu ứng đảo nhiệt; “several degrees” là mức nhiệt TĂNG do nhà cao tầng. Con số “five degrees” cho mức giảm không hề xuất hiện → Not Given. Bẫy: số liệu tự thêm vào."},
+{t:"tfng",q:"Developers usually prefer building parks to building housing.",a:"False",ex:"Developers cho rằng nhà ở là ưu tiên cấp bách hơn → ngược với câu hỏi nên là False (không phải Not Given vì bài có nhắc trực tiếp)."},
+{t:"mcq",q:"What do critics say about smaller green projects?",o:["They are impossible to build","They can be expensive to maintain and favour richer areas","They take space away from housing","They are unpopular with residents"],a:"B",ex:"Đoạn 2: “costly to maintain” và “wealthier districts tend to benefit first”. A, D không được nhắc; C là ý của developers, không phải của critics (bẫy gán sai người nói)."},
+{t:"mcq",q:"Why does the writer mention the survey?",o:["To prove parks are cheaper than housing","To show that access to parks is unequal","To compare cities in different countries","To suggest most people dislike parks"],a:"B",ex:"Một phần ba khu thu nhập thấp có công viên so với gần hai phần ba khu thu nhập cao → minh hoạ sự bất bình đẳng. Các đáp án khác không có trong bài."},
+{t:"gap",q:"Some councils have converted unused ______ into green areas.",a:["car parks","car park"],ex:"Đoạn 2: “converting unused car parks”. Chú ý giới hạn số từ và dùng đúng từ trong bài."}
+],"Reading",()=>"PASSAGE:\n"+RP.join("\n\n"));
+
+let LS=[["A","Good morning, City Library. How can I help?"],["B","Hi, I’d like to join the library. I’m a student at the university."],["A","Of course. Could I have your full name, please?"],["B","It’s Linh Tran. That’s L-I-N-H, and Tran is T-R-A-N."],["A","Thank you. Student membership costs twenty-five pounds a year, but if you pay before the end of March, you get ten percent off."],["B","That’s great. Can I borrow DVDs as well?"],["A","Books and magazines are free to borrow, but DVDs are two pounds each, for one week."],["B","And what time do you close on Saturdays?"],["A","We open at nine and close at four on Saturdays, but on weekdays we stay open until eight in the evening."],["B","Perfect. I’ll pay now by card."]];
+let lc=0;
+function speak(){if(!("speechSynthesis" in window)){$("#ln").textContent="Trình duyệt không hỗ trợ audio, hãy làm bài rồi xem transcript.";return}
+ speechSynthesis.cancel();const vs=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));lc++;$("#ln").textContent="Số lần nghe: "+lc;
+ LS.forEach(([w,t])=>{const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";if(vs.length)u.voice=vs[w==="A"?0:Math.min(1,vs.length-1)];u.pitch=w==="A"?1:1.3;u.rate=+$("#lrate").value;speechSynthesis.speak(u)})}
+$("#lp").onclick=speak;
+$("#lpa").onclick=()=>{if(!("speechSynthesis" in window))return;speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()};
+mkQuiz("lq",[
+{t:"gap",q:"Surname: ______",a:["Tran"],ex:"Người nói đánh vần T-R-A-N. “Linh” là tên (first name), bẫy là điền nhầm tên thay vì họ."},
+{t:"gap",q:"Annual student membership: £______",a:["25","twentyfive"],ex:"“twenty-five pounds a year”. Con số 10 (percent) là bẫy nhiễu về giảm giá, không phải phí."},
+{t:"mcq",q:"The discount applies if you pay before the…",o:["end of February","end of March","end of April"],a:"B",ex:"“before the end of March”. Luôn chú ý mốc thời gian, các tháng khác không được nhắc."},
+{t:"mcq",q:"What are the rules for borrowing DVDs?",o:["Free for one week","£2 each for one week","£2 each for two weeks"],a:"B",ex:"“Books and magazines are free” là bẫy cho đáp án A; DVD thì “two pounds each, for one week”."},
+{t:"gap",q:"Saturday closing time: ______",a:["4","four","4pm","1600"],ex:"“open at nine and close at four on Saturdays”. Bẫy: “eight” là giờ đóng cửa ngày thường."},
+{t:"mcq",q:"On weekdays the library closes at…",o:["4 p.m.","6 p.m.","8 p.m."],a:"C",ex:"“on weekdays we stay open until eight in the evening”. 4 p.m. là giờ của thứ Bảy."}
+],"Listening",()=>"TRANSCRIPT:\n"+LS.map(([w,t])=>w+": "+t).join("\n"),()=>{const t=$("#lt");t.hidden=false;t.innerHTML="<h3>📝 Transcript</h3>"+LS.map(([w,x])=>"<p><b>"+w+":</b> "+esc(x)+"</p>").join("")});
+
+/* VOCAB: [topic, meaning, example, {n,v,adj,adv}] */
+const V=[
+["Môi trường","duy trì, bền vững","We need sustainable energy to sustain economic growth.",{n:"sustainability",v:"sustain",adj:"sustainable",adv:"sustainably"}],
+["Môi trường","gây ô nhiễm","Factories that pollute rivers should face heavy fines.",{n:"pollution / pollutant",v:"pollute",adj:"polluted"}],
+["Môi trường","xấu đi, suy giảm","Air quality has deteriorated rapidly in many cities.",{n:"deterioration",v:"deteriorate",adj:"deteriorating"}],
+["Giáo dục","hiểu, bao quát","A comprehensive curriculum improves reading comprehension.",{n:"comprehension",v:"comprehend",adj:"comprehensive / comprehensible",adv:"comprehensively"}],
+["Giáo dục","tạo động lực","Motivated students tend to achieve better results.",{n:"motivation",v:"motivate",adj:"motivated / motivating"}],
+["Giáo dục","giáo dục","Educational programmes should foster critical thinking.",{n:"education / educator",v:"educate",adj:"educational",adv:"educationally"}],
+["Công nghệ","đổi mới, sáng tạo","Innovative start-ups are reshaping the economy.",{n:"innovation / innovator",v:"innovate",adj:"innovative",adv:"innovatively"}],
+["Công nghệ","phụ thuộc","Over-dependence on smartphones can harm concentration.",{n:"dependence / dependency",v:"depend",adj:"dependent"}],
+["Công nghệ","tự động hoá","Automation has made many manual jobs redundant.",{n:"automation",v:"automate",adj:"automatic / automated",adv:"automatically"}],
+["Sức khoẻ","ngăn ngừa","Prevention is better than cure, so preventive care matters.",{n:"prevention",v:"prevent",adj:"preventive / preventable"}],
+["Sức khoẻ","có lợi, lợi ích","Regular exercise is highly beneficial for mental health.",{n:"benefit",v:"benefit",adj:"beneficial",adv:"beneficially"}],
+["Xã hội & Việc làm","tuyển dụng, việc làm","Rising unemployment is a major concern for governments.",{n:"employment / employer / employee",v:"employ",adj:"employed / unemployed"}],
+["Xã hội & Việc làm","đáng kể, ý nghĩa","There has been a significant increase in remote working.",{n:"significance",v:"signify",adj:"significant",adv:"significantly"}],
+["Xã hội & Việc làm","đóng góp","Volunteers make a valuable contribution to local communities.",{n:"contribution / contributor",v:"contribute",adj:"contributory"}],
+["Xã hội & Việc làm","toàn cầu hoá","Globalisation has increased cultural exchange worldwide.",{n:"globalisation",v:"globalise",adj:"global",adv:"globally"}],
+["Xã hội & Việc làm","đa dạng","A diverse workforce brings fresh perspectives.",{n:"diversity",v:"diversify",adj:"diverse",adv:"diversely"}],
+["Xã hội & Việc làm","đáng tin cậy","Reliable public transport reduces reliance on cars.",{n:"reliability / reliance",v:"rely",adj:"reliable",adv:"reliably"}]];
+const POS={n:"n.",v:"v.",adj:"adj.",adv:"adv."};let fp="all",done=store.get("ib_done",{});
+[...new Set(V.map(x=>x[0]))].forEach(t=>$("#vt").add(new Option(t,t)));$("#vt").insertBefore(new Option("Tất cả chủ đề","all"),$("#vt").firstChild);$("#vt").value="all";
+[["all","Tất cả"],["n","Danh từ"],["v","Động từ"],["adj","Tính từ"],["adv","Trạng từ"]].forEach(([k,n])=>{const b=document.createElement("button");b.className="chipb"+(k==="all"?" on":"");b.textContent=n;b.onclick=()=>{fp=k;$$("#vp button").forEach(x=>x.classList.toggle("on",x===b));vr()};$("#vp").append(b)});
+function vr(){const q=$("#vs").value.toLowerCase(),t=$("#vt").value;
+ $("#vl").innerHTML=V.filter(x=>(t==="all"||x[0]===t)&&(fp==="all"||x[3][fp])&&(!q||JSON.stringify(x).toLowerCase().includes(q))).map(x=>{const id=x[3].v,f=x[3];
+  return `<div class="card ${done[id]?"learned":""}"><div class="w"><b>${esc(id)}</b><button class="chipb ${done[id]?"on":""}" data-id="${esc(id)}">${done[id]?"✓ Đã thuộc":"Đánh dấu thuộc"}</button></div><div class="mut">${esc(x[0])} · ${esc(x[1])}</div><div style="margin:8px 0">${Object.keys(POS).filter(k=>f[k]).map(k=>`<div class="${fp===k?"hi":""}"><span class="tag ${k}">${POS[k]}</span>${esc(f[k])}</div>`).join("")}</div><div class="mut">💬 ${esc(x[2])}</div></div>`}).join("")||"<p class='mut'>Không tìm thấy từ nào.</p>"}
+$("#vl").onclick=e=>{const id=e.target.dataset.id;if(id){done[id]=!done[id];store.set("ib_done",done);vr()}};
+/* VOICE */
+const LG={uk:"en-GB",us:"en-US",au:"en-AU"};
+function say(t,acc,rate){if(!("speechSynthesis" in window))return;speechSynthesis.cancel();const vs=speechSynthesis.getVoices().filter(v=>v.lang.replace("_","-")===LG[acc]),u=new SpeechSynthesisUtterance(t);u.lang=LG[acc];u.voice=vs.find(v=>/natural|google|premium|enhanced|daniel|samantha|karen/i.test(v.name))||vs[0]||null;u.rate=rate||1;speechSynthesis.speak(u)}
+function model(out){const c=document.createElement("div");c.className="card";c.innerHTML=`<b>🔊 Câu trả lời mẫu giọng bản xứ</b><div class="row"><button class="btn main" data-g>▶ Tạo & nghe</button><button class="btn" data-p>⏸ Dừng / tiếp tục</button><select data-r><option value=".8">Chậm</option><option value="1" selected>Thường</option></select></div><p class="mut">Mẹo shadowing: nghe từng câu rồi nhại lại để luyện ngữ điệu và nối âm.</p><div class="out" data-t></div>`;out.append(c);
+ let txt="";const T=c.querySelector("[data-t]"),g=c.querySelector("[data-g]"),play=()=>say(txt,$("#acc").value,+c.querySelector("[data-r]").value);
+ g.onclick=async()=>{if(txt)return play();g.disabled=true;T.textContent="🌸 Đang soạn câu trả lời mẫu...";try{const s=await claude.use("sample");const r=await s(`Write ONE model spoken answer at IELTS Speaking band 8 for the question below. Natural spoken English with contractions, linking words, 1-2 idioms and a personal example. Length: Part 1 about 60 words, Part 3 about 90 words, Part 2 about 170 words. Output ONLY the answer text, no labels or markdown.\nPart: ${$("#sp").value}\nQuestion: ${$("#sq").textContent}`,{modelTier:"complex",cache:false});txt=r.text.replace(/[*#_]/g,"").trim();T.textContent=txt;g.textContent="↺ Nghe lại";play()}catch(e){T.textContent="Chưa tạo được, bạn thử lại nhé."}finally{g.disabled=false}};
+ c.querySelector("[data-p]").onclick=()=>{speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()}}
+$("#mic").className="btn main";$("#mic").style.fontSize="1.15rem";
+(async()=>{const d=await claude.use("dictation");if(d){d.onPartial(({text})=>{$("#ms").textContent="🎙 "+text});return}
+ const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return;const r=new SR();r.lang="en-US";r.continuous=true;let on=false;
+ r.onresult=e=>{$("#st").value+=" "+e.results[e.results.length-1][0].transcript;$("#st").oninput()};r.onend=()=>{on=false;$("#mic").textContent="🎙 Nói để ghi lại"};
+ $("#mic").hidden=false;$("#mic").onclick=()=>{try{if(on)r.stop();else{r.start();on=true;$("#mic").textContent="⏹ Dừng"}}catch(e){}}})();
+
+/* BLIND BOX */
+const st=document.createElement("style");st.textContent=".gift{font-size:3.4rem;background:none;border:0;cursor:pointer;animation:bob 1.6s ease-in-out infinite}.gift.open{animation:shk .6s}@keyframes bob{50%{transform:translateY(-6px) rotate(-4deg)}}@keyframes shk{20%{transform:rotate(-18deg) scale(1.2)}40%{transform:rotate(18deg) scale(1.2)}60%{transform:rotate(-12deg)}80%{transform:rotate(12deg)}}.pop{font-weight:900;color:var(--acc);font-size:1.1rem;margin:4px 0}";document.head.append(st);
+function addBox(sec,title,pull,extra){const c=document.createElement("div");c.className="card";c.style.textAlign="center";c.innerHTML=`<button class="gift" aria-label="Bóc túi mù">🎁</button><div><b>Túi mù ${title}</b></div><div class="pop"></div>${extra||""}<div class="mut">Bấm vào túi để bóc đề ngẫu nhiên, trúng đề nào làm đề đó!</div>`;
+ const g=c.querySelector(".gift"),p=c.querySelector(".pop");
+ g.onclick=async()=>{g.classList.add("open");p.textContent="Đang mở túi...";await new Promise(r=>setTimeout(r,650));g.classList.remove("open");try{p.textContent="🎉 Trúng: "+await pull()}catch(e){p.textContent="😢 Túi bị kẹt, bạn bấm lại nhé."}};
+ $("#"+sec).prepend(c);return c}
+[["Task 2 · Mạng xã hội","Task 2: Some people say social media has made people less sociable. To what extent do you agree or disagree?"],["Task 2 · Du lịch","Task 2: International tourism brings both benefits and problems to local communities. Discuss the advantages and disadvantages."],["Task 2 · Làm việc tại nhà","Task 2: More people now work from home. Do the advantages of this trend outweigh the disadvantages?"],["Task 2 · Tội phạm","Task 2: Some believe prison is the best way to reduce crime, while others think education is more effective. Discuss both views and give your opinion."],["Task 1 · Bảng số liệu","Task 1: The table shows average monthly student spending (in dollars) on housing, food and transport. London: 900, 300, 120. Hanoi: 200, 150, 30. Sydney: 800, 280, 100. Summarise the information and make comparisons where relevant."]].forEach(x=>{WQ.push(x);$("#wq").add(new Option(x[0],WQ.length-1))});
+addBox("writing","Writing",async()=>{const i=Math.floor(Math.random()*WQ.length);$("#wq").value=i;$("#wp").value=WQ[i][1];$("#wt").value="";$("#wc").textContent="0 từ";$("#wo").innerHTML="";return WQ[i][0]});
+SQ["Part 1"].push("Do you enjoy cooking?","What kind of weather do you like?");SQ["Part 2"].push("Describe a memorable trip you took.\nYou should say:\n- where you went\n- who you went with\n- what you did\n- and explain why it was memorable.");SQ["Part 3"].push("How has tourism changed in your country?");
+const sb=addBox("speaking","Speaking",async()=>{const k=pick(Object.keys(SQ)),q=pick(SQ[k]);$("#sp").value=k;$("#sq").textContent=q;$("#st").value="";$("#sc").textContent="0 từ";$("#so").innerHTML="";say(q.replace(/\n- /g,". "),$("#acc").value);return k+" · "+q.split("\n")[0]},`<div class="row" style="justify-content:center"><select id="acc"><option value="uk">🇬🇧 Giọng Anh</option><option value="us">🇺🇸 Giọng Mỹ</option><option value="au">🇦🇺 Giọng Úc</option></select><button class="btn" id="sread">🔊 Giám khảo đọc lại</button></div>`);
+$("#sread").onclick=()=>say($("#sq").textContent.replace(/\n- /g,". "),$("#acc").value);
+const TOP=["Du lịch","Công nghệ","Sức khoẻ","Môi trường","Giáo dục","Văn hoá","Thể thao","Đô thị","Ẩm thực","Khoa học","Công việc","Nghệ thuật"];
+const QF=`Item formats (explanations ex in Vietnamese: quote the evidence and say why the other options are wrong): {"t":"tfng","q":"statement","a":"True|False|Not Given","ex":".."} {"t":"mcq","q":"..","o":["..","..",".."],"a":"A|B|C","ex":".."} {"t":"gap","q":"sentence containing ______","a":["answer","variant"],"ex":".."}. Include realistic distractors. Return ONLY valid JSON.`;
+async function gen(p){const s=await claude.use("sample");if(!s)throw 0;const v=await s.json(p,{modelTier:"complex",cache:false});if(!Array.isArray(v.q)||v.q.length<4||!v.q.every(x=>["tfng","mcq","gap"].includes(x.t)&&x.a&&x.ex&&x.q))throw 1;return v}
+addBox("reading","Reading",async()=>{const t=pick(TOP),keep=$("#rq").innerHTML;$("#rq").innerHTML="<p class='mut'>🎁 Đang chuẩn bị đề...</p>";
+ try{const v=await gen(`Create an original IELTS Academic Reading mini-test (band 6.5-7.5) on the topic "${t}" (write in English). JSON: {"title":"..","passage":["p1","p2","p3"],"q":[6 items: 2 tfng, 2 mcq, 2 gap]}. Passage about 280 words. gap: max two words taken from the passage. ${QF}`);
+  if(!Array.isArray(v.passage))throw 2;$("#rp").innerHTML=v.passage.map(p=>"<p>"+esc(String(p))+"</p>").join("");$("#reading h2").textContent="📖 Reading · "+v.title;mkQuiz("rq",v.q,"Reading",()=>"PASSAGE:\n"+v.passage.join("\n\n"));return t+" – "+v.title
+ }catch(e){$("#rq").innerHTML=keep;return t+" (AI chưa tạo được đề, bạn thử lại nhé)"}});
+addBox("listening","Listening",async()=>{const t=pick(TOP),keep=$("#lq").innerHTML;$("#lq").innerHTML="<p class='mut'>🎁 Đang chuẩn bị đề...</p>";
+ try{const v=await gen(`Create an original IELTS Listening Section 1/2 style conversation (speakers A and B, 10-14 lines, about 170 words, with names, numbers, times or prices that create distractors) on the topic "${t}", in English. JSON: {"title":"..","lines":[["A",".."],["B",".."]],"q":[6 items: 3 gap (one or two words or a number, give both digit and word forms in a), 3 mcq]}. ${QF}`);
+  if(!Array.isArray(v.lines)||!v.lines.length)throw 2;LS=v.lines.map(l=>[String(l[0]),String(l[1])]);lc=0;$("#ln").textContent="";$("#lt").hidden=true;$("#listening h2").textContent="🎧 Listening · "+v.title;
+  mkQuiz("lq",v.q,"Listening",()=>"TRANSCRIPT:\n"+LS.map(([w,x])=>w+": "+x).join("\n"),()=>{const e=$("#lt");e.hidden=false;e.innerHTML="<h3>📝 Transcript</h3>"+LS.map(([w,x])=>"<p><b>"+esc(w)+":</b> "+esc(x)+"</p>").join("")});return t+" – "+v.title
+ }catch(e){$("#lq").innerHTML=keep;return t+" (AI chưa tạo được đề, bạn thử lại nhé)"}});
+/* PLACEMENT TEST */
+const PLS=[['A','Hello, Green Hill Language Centre.'],['B','Hi, I’m calling about the evening English course. When does it start?'],['A','The next course begins on the fourteenth of October, and it runs for ten weeks.'],['B','Great. How much is it?'],['A','It’s two hundred and forty pounds, but students get a fifteen percent discount if they register before the first of October.'],['B','I’m a student, so that’s perfect. What time are the classes?'],['A','Tuesdays and Thursdays, from six thirty to eight thirty. Originally it was seven, but we changed it last week.'],['B','Hmm, eight thirty is a bit late for me. Do you have a weekend class?'],['A','Yes, Saturdays at ten, though that class is almost full. I’d recommend booking today.'],['B','OK, please put me down for the Saturday one. My name is Hanh Pham.']];
+const PL=[{t:'gap',q:'The course lasts ______ weeks.',a:['10','ten'],ex:'Nghe “runs for ten weeks”. Câu dễ, chú ý số đếm.'},{t:'gap',q:'Price before discount: £______',a:['240','twohundredandforty','twohundredforty'],ex:'Nghe “two hundred and forty pounds”. 15% là mức giảm, không phải giá tiền.'},{t:'mcq',q:'Students get a discount if they register before…',o:['1 October','14 October','1 November'],a:'A',ex:'“before the first of October”. 14 October là ngày khai giảng, bẫy ngày tháng.'},{t:'mcq',q:'On weekdays the classes are from…',o:['6.30 to 8.30','7.00 to 9.00','6.00 to 8.00'],a:'A',ex:'Giờ cũ là bảy giờ nhưng đã đổi: “from six thirty to eight thirty”. Bẫy thông tin được sửa lại.'},{t:'mcq',q:'Why does the caller choose the Saturday class?',o:['It is cheaper','The evening class finishes too late for them','They want to start earlier'],a:'B',ex:'Người gọi nói “eight thirty is a bit late for me”. Lý do không nói thẳng nên cần suy luận.'},{t:'gap',q:'Caller’s surname: ______',a:['Pham'],ex:'Người gọi tên Hanh Pham, họ là Pham. Đừng điền nhầm tên riêng.'}];
+const PRP='The four-day working week is moving from a radical idea to a practical experiment. In a trial involving more than sixty companies, employees kept their full salaries but worked thirty-two hours instead of forty. Most firms reported that productivity stayed the same or even improved, partly because meetings became shorter and workers were more focused. Staff also reported lower burnout and fewer sick days. Nevertheless, the approach is not suitable everywhere. Hospitals, restaurants and other services that must stay open all week struggle to reduce hours without hiring extra staff, which raises costs. Some economists therefore warn that the benefits seen in office-based jobs may not apply to the wider economy, and they call for longer trials before governments introduce new laws.';
+const PR=[{t:'tfng',q:'The employees in the trial worked thirty-two hours a week.',a:'True',ex:'Bài nói “thirty-two hours instead of forty” nên là True.'},{t:'tfng',q:'Employees in the trial received lower salaries.',a:'False',ex:'“kept their full salaries” nghĩa là ngược lại nên là False.'},{t:'mcq',q:'According to the passage, why did productivity stay stable?',o:['Workers were paid more','Meetings were shorter and staff were more focused','Companies hired extra staff'],a:'B',ex:'Đáp án ở “meetings became shorter and workers were more focused”. Đáp án C là bẫy lấy từ ngữ cảnh ngành dịch vụ.'},{t:'tfng',q:'Burnout fell most among younger employees.',a:'Not Given',ex:'Bài chỉ nói “lower burnout”, không nhắc nhóm tuổi nên là Not Given.'},{t:'mcq',q:'What problem do hospitals and restaurants face?',o:['They cannot attract customers','Cutting hours may require extra staff and raise costs','Their employees refuse shorter weeks'],a:'B',ex:'“struggle to reduce hours without hiring extra staff, which raises costs”.'},{t:'mcq',q:'What is the writer’s attitude in the final sentence?',o:['Strongly opposed to the idea','Cautious, wanting more evidence','Certain it will succeed everywhere'],a:'B',ex:'Các nhà kinh tế “warn” và “call for longer trials”, nghĩa là thận trọng và cần thêm bằng chứng.'}];
+const PWQ='Writing: Some people think young people should be required to do unpaid community work. Do you agree or disagree? Give reasons and examples. Write 150–200 words.',PSQ='Speaking: Describe a person who has influenced you. Say who they are, how you know them, and why they influenced you. Speak for about one minute.';
+$('#prp').innerHTML='<p>'+esc(PRP)+'</p>';$('#pwq').textContent=PWQ;$('#psq').textContent=PSQ;
+mkQuiz('plq',PL,'Listening',()=>'TRANSCRIPT:\n'+PLS.map(([w,t])=>w+': '+t).join('\n'));
+mkQuiz('prq',PR,'Reading',()=>'PASSAGE:\n'+PRP);
+$$('#plq [data-sub],#prq [data-sub]').forEach(b=>{b.parentElement.style.display='none'});
+let pc=0;
+$('#pl').onclick=()=>{if(pc>=2){$('#pl').textContent='Đã nghe đủ 2 lần';return}pc++;speechSynthesis.cancel();const vs=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));PLS.forEach(([w,t])=>{const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';if(vs.length)u.voice=vs[w==='A'?0:Math.min(1,vs.length-1)];u.pitch=w==='A'?1:1.3;speechSynthesis.speak(u)})};
+$('#pw').oninput=()=>{$('#pwc').textContent=words($('#pw').value)+' từ'};
+$('#psr').onclick=()=>say(PSQ.replace('Speaking: ',''),'uk');
+(async()=>{const d=await claude.use('dictation'),b=$('#pmic');if(!d){b.hidden=true;return}let on=false;d.onState(({state})=>{on=state==='listening'&&window.dtar===$('#ps');b.textContent=on?'⏹ Dừng':'🎙 Nói'});b.onclick=()=>{if(on){d.stop();return}window.dtar=$('#ps');d.start().catch(()=>{})}})();
+function score(id,Q){const R=$('#'+id);let ok=0;const W=[];Q.forEach((x,i)=>{const v=R.querySelector(`[data-i='${i}']`).value.trim(),r=x.t==='gap'?x.a.map(norm).includes(norm(v)):v===x.a;if(r)ok++;else W.push(`Q${i+1} ${x.q} | chọn: ${v||'(trống)'} | đúng: ${x.a[0]===undefined||typeof x.a==='string'?x.a:x.a[0]}`)});return{ok,W}}
+const bf=r=>[[1,8],[.83,7],[.67,6],[.5,5.5],[.33,5],[.17,4.5],[0,4]].find(x=>r>=x[0])[1];
+$('#pres').onclick=e=>{if(e.target.dataset.go)show(e.target.dataset.go)};
+$('#pgo').onclick=async()=>{const w=$('#pw').value,sp=$('#ps').value,R=$('#pres'),btn=$('#pgo');
+ if(words(w)<50||words(sp)<20){R.innerHTML='<div class=\'card\'>Bạn hoàn thành Writing (ít nhất 50 từ) và Speaking (ít nhất 20 từ) trước khi nộp nhé 🌷</div>';return}
+ const L=score('plq',PL),Rd=score('prq',PR),tg=+$('#ptg').value,hr=+$('#phr').value;$('#plq [data-sub]').click();$('#prq [data-sub]').click();
+ btn.disabled=true;R.innerHTML='<div class=\'card\'><p class=\'mut\'>🌸 Đang chấm bài test của bạn...</p></div>';
+ const clean=t=>md(t.replace(/[WS]_BAND:.*\n?/g,''));
+ try{const s=await claude.use('sample');if(!s)throw 0;
+  const r=await s(`Bạn là giám khảo IELTS. Đây là TEST ĐẦU VÀO ngắn của học viên Việt, mục tiêu band ${tg}. Chấm nghiêm theo band descriptors, bài ngắn nên ước lượng thận trọng.\nĐỀ ${PWQ}\nBÀI WRITING (${words(w)} từ):\n${w}\n\nĐỀ ${PSQ}\nBẢN GHI SPEAKING:\n${sp}\n\nLISTENING đúng ${L.ok}/6. Câu sai:\n${L.W.join('\n')||'không có'}\nREADING đúng ${Rd.ok}/6. Câu sai:\n${Rd.W.join('\n')||'không có'}\n\nTrả lời tiếng Việt (câu ví dụ giữ tiếng Anh), đúng định dạng:\nW_BAND: x.x\nS_BAND: x.x\n## Writing\n(4 tiêu chí kèm điểm và nhận xét; ít nhất 6 lỗi: câu gốc → câu sửa → giải thích)\n## Speaking\n(4 tiêu chí kèm điểm; ít nhất 5 lỗi: gốc → sửa → giải thích; Pronunciation chỉ ước lượng từ văn bản)\n## Listening và Reading\n(nguyên nhân từng câu sai và cách tránh)\n## Kỹ năng cần ưu tiên\n(xếp hạng 4 kỹ năng, lý do cụ thể)\n## Lộ trình 4 tuần đầu để tiến tới band ${tg}`,{modelTier:'complex',cache:false,onText:({text})=>{R.innerHTML='<div class=\'card out\'>'+clean(text)+'</div>'}});
+  const bw=+(r.text.match(/W_BAND:\s*([\d.]+)/)||[])[1],bs=+(r.text.match(/S_BAND:\s*([\d.]+)/)||[])[1];if(!bw||!bs)throw 1;
+  const bl=bf(L.ok/6),br=bf(Rd.ok/6),ov=Math.round((bl+br+bw+bs)/4*2)/2,gap=tg-ov,hrs=gap>0?Math.round(gap*200*(tg>=8?1.5:tg>=7.5?1.25:1)):0,wk=hrs/hr,lo=Math.max(1,Math.round(wk*.8/4.3)),hi=Math.max(lo+1,Math.round(wk*1.3/4.3));
+  const sk=[['🎧 Listening',bl,'listening'],['📖 Reading',br,'reading'],['✍️ Writing',bw,'writing'],['🎤 Speaking',bs,'speaking']],weak=[...sk].sort((a,b)=>a[1]-b[1]).slice(0,2);
+  R.innerHTML=`<div class='card' style='text-align:center'><div class='mut'>Band hiện tại (ước lượng)</div><div class='band'>${ov}</div><p>Mục tiêu của bạn: <b>${tg}</b></p></div><div class='card'><h3>Điểm từng kỹ năng</h3>${sk.map(([n,b])=>`<div>${n}: <b>${b}</b><div class='bar'><i style='width:${b/9*100}%'></i></div></div>`).join('')}</div><div class='card'><h3>🎯 Nên ưu tiên cải thiện</h3>${weak.map(([n,b,t])=>`<div class='row'><span>${n}: ${b}${tg>b?' (cách mục tiêu '+(tg-b).toFixed(1)+' band)':''}</span><button class='btn' data-go='${t}'>Luyện ngay</button></div>`).join('')}</div><div class='card'><h3>⏳ Thời gian dự kiến</h3>${gap>0?`Cần tăng khoảng <b>${gap.toFixed(1)} band</b>, tương đương khoảng ${hrs} giờ học. Với ${hr} giờ mỗi tuần, bạn cần khoảng <b>${lo}–${hi} tháng</b>.`:'Bạn đã đạt hoặc vượt mục tiêu 🎉 Hãy giữ phong độ và luyện đề đều đặn.'}<p class='mut'>Ước tính tham khảo dựa trên mốc khoảng 200 giờ cho mỗi band (band cao hơn thì khó hơn). Bài test ngắn nên kết quả chỉ mang tính định hướng.</p></div><div class='card out'>`+clean(r.text)+'</div>';
+  const h=store.get('ib_h',[]);h.unshift({k:'Test đầu vào',b:ov,d:new Date().toLocaleDateString('vi-VN')});store.set('ib_h',h.slice(0,12));hist();
+ }catch(err){R.innerHTML='<div class=\'card\'>Chưa chấm được bài test (cần mở trang trong claude.ai và cho phép AI). Bạn thử nộp lại nhé.</div>'}finally{btn.disabled=false}};
+/* VOCAB 2.0 */
+V.push(['Môi trường','giảm nhẹ','Governments must mitigate the effects of climate change.',{n:'mitigation',v:'mitigate',adj:'mitigating'}],['Môi trường','làm trầm trọng thêm','Cheap fuel has exacerbated the traffic problem.',{n:'exacerbation',v:'exacerbate',adj:'exacerbated'}],['Xã hội & Việc làm','không thể tránh khỏi','Some job losses are inevitable as technology advances.',{n:'inevitability',adj:'inevitable',adv:'inevitably'}],['Xã hội & Việc làm','đáng kể, lớn','A substantial number of students now study abroad.',{n:'substance',v:'substantiate',adj:'substantial',adv:'substantially'}],['Xã hội & Việc làm','miễn cưỡng, ngần ngại','Many people are reluctant to change their habits.',{n:'reluctance',adj:'reluctant',adv:'reluctantly'}],['Xã hội & Việc làm','thích nghi','Young people adapt quickly to new technology.',{n:'adaptation / adaptability',v:'adapt',adj:'adaptable'}],['Xã hội & Việc làm','thay đổi, đa dạng','Prices vary widely between regions.',{n:'variety / variation',v:'vary',adj:'various / variable',adv:'variously'}],['Giáo dục','quyết định','Students must decide which subjects to study.',{n:'decision',v:'decide',adj:'decisive',adv:'decisively'}],['Giáo dục','thành công','Hard work helps students succeed in exams.',{n:'success',v:'succeed',adj:'successful',adv:'successfully'}]);
+const LVL={pollute:'e',educate:'e',benefit:'e',motivate:'e',employ:'e',decide:'e',succeed:'e',prevent:'m',contribute:'m',depend:'m',innovate:'m',automate:'m',rely:'m',diversify:'m',reluctant:'m',adapt:'m',vary:'m',sustain:'h',deteriorate:'h',comprehend:'h',signify:'h',globalise:'h',mitigate:'h',exacerbate:'h',inevitable:'h',substantial:'h'},LB={e:'🟢 Dễ',m:'🟡 Vừa',h:'🔴 Khó'};
+const IDI=[['e','a piece of cake','dễ như ăn kẹo','The reading test was a piece of cake for her.'],['e','under the weather','không khoẻ, hơi mệt','I’m feeling a bit under the weather today.'],['e','once in a blue moon','hiếm khi, rất ít khi','We eat out only once in a blue moon.'],['m','hit the books','học hành chăm chỉ','I have to hit the books before the exam.'],['m','get the hang of','dần nắm được, quen với','It took me a month to get the hang of this software.'],['m','on the same page','cùng quan điểm, hiểu giống nhau','Let’s make sure we’re all on the same page.'],['m','a blessing in disguise','trong cái rủi có cái may','Losing that job was a blessing in disguise.'],['h','burn the midnight oil','thức khuya làm việc hoặc học','She burned the midnight oil to finish her thesis.'],['h','bite the bullet','cắn răng chịu đựng, làm điều khó','I decided to bite the bullet and speak English every day.'],['h','the tip of the iceberg','phần nổi của tảng băng','Air pollution is just the tip of the iceberg.'],['h','a double-edged sword','con dao hai lưỡi','Social media is a double-edged sword.'],['h','go the extra mile','nỗ lực hơn mức yêu cầu','Good teachers go the extra mile for their students.'],['h','cut corners','làm ẩu để tiết kiệm','Some factories cut corners on safety.']];
+const PH=[['e','To be honest, I’m not a big fan of…','Nói thật là mình không thích lắm… (mở đầu Speaking)','To be honest, I’m not a big fan of fast food.'],['e','It depends on…','Còn tuỳ vào… (khi chưa biết trả lời thế nào)','It depends on how much free time I have.'],['m','One of the main reasons why … is that …','Một trong những lý do chính khiến… là… (Speaking, Writing)','One of the main reasons why people move to cities is that they offer better jobs.'],['m','Having said that, …','Dù vậy, … (chuyển sang ý đối lập)','Technology is useful. Having said that, it can be addictive.'],['m','What really matters is …','Điều thực sự quan trọng là…','What really matters is practising a little every day.'],['m','I’d say that … mainly because …','Mình cho rằng… chủ yếu vì… (nêu quan điểm)','I’d say that cycling is better mainly because it’s cheap.'],['h','Not only does … but it also …','Không những… mà còn… (đảo ngữ, ăn điểm Grammar)','Not only does exercise improve health, but it also boosts concentration.'],['h','The extent to which … largely depends on …','Mức độ… phần lớn phụ thuộc vào… (Writing Task 2)','The extent to which technology helps learning largely depends on how it is used.'],['h','It is widely believed that …, yet this overlooks the fact that …','Nhiều người tin rằng…, nhưng điều này bỏ qua thực tế rằng… (Writing)','It is widely believed that money brings happiness, yet this overlooks the fact that relationships matter more.'],['h','Were it not for …, … would not be possible','Nếu không có…, thì… đã không thể (điều kiện đảo ngữ)','Were it not for the internet, remote work would not be possible.'],['h','This is not to say that …, but rather that …','Điều này không có nghĩa là…, mà là… (Writing)','This is not to say that exams are useless, but rather that they are not enough.']];
+const ITEMS=[...V.map(x=>{const f=x[3],id=f.v||f.adj||f.n;return{k:'w',id,lv:LVL[id]||'m',head:id,tp:x[0],m:x[1],ex:x[2],f}}),...IDI.map(x=>({k:'i',id:x[1],lv:x[0],head:x[1],m:x[2],ex:x[3]})),...PH.map(x=>({k:'p',id:x[1],lv:x[0],head:x[1],m:x[2],ex:x[3]}))];
+let vm='words',vlv='all',vwk=false,Qz=null;const weak=store.get('ib_weak',{});
+const sh=a=>[...a].sort(()=>Math.random()-.5),pk=(a,n)=>sh(a).slice(0,n);
+function mkQz(){const lv=x=>vlv==='all'||x.lv===vlv,PW=ITEMS.filter(x=>x.k==='w'),W=PW.filter(lv),I=ITEMS.filter(x=>x.k==='i'),IL=I.filter(lv),qs=[];
+ pk(W,4).forEach(x=>qs.push({k:'w',id:x.id,mm:x.m,q:`Từ nào có nghĩa “${x.m}”?`,a:x.id,o:sh([x.id,...pk(PW.filter(y=>y!==x),3).map(y=>y.id)])}));
+ pk(W,3).forEach(x=>{const src=x.f.v?'v':x.f.adj?'adj':'n',ps=['n','v','adj','adv'].filter(p=>x.f[p]&&p!==src);if(!ps.length)return;const p=pk(ps,1)[0],cor=x.f[p].split(' / ')[0],nm={n:'danh từ (n.)',v:'động từ (v.)',adj:'tính từ (adj.)',adv:'trạng từ (adv.)'}[p],ds=pk([...new Set(PW.filter(y=>y!==x).flatMap(y=>Object.values(y.f).map(s=>s.split(' / ')[0])).filter(s=>s&&s!==cor))],3);qs.push({k:'w',id:x.id,mm:x.m,q:`Dạng ${nm} của “${x.id}” là gì?`,a:cor,o:sh([cor,...ds])})});
+ pk(IL,3).forEach(x=>qs.push({k:'i',id:x.id,mm:x.m,q:`Idiom “${x.head}” nghĩa là gì?`,a:x.m,o:sh([x.m,...pk(I.filter(y=>y!==x),3).map(y=>y.m)])}));
+ Qz={qs:sh(qs),i:0,ok:0,bad:[],lock:0}}
+function qz(){const L=$('#vl');if(!Qz)mkQz();
+ if(!Qz.qs.length){L.innerHTML=`<div class='card'>Chưa có đủ từ ở cấp độ này, bạn chọn cấp độ khác nhé.</div>`;return}
+ if(Qz.i>=Qz.qs.length){const b=Qz.bad;L.innerHTML=`<div class='card' style='text-align:center'><div class='band'>${Qz.ok}/${Qz.qs.length}</div><p>${b.length?'Những từ bạn chưa nhớ đã được đánh dấu 🔖 để ôn lại:':'Tuyệt vời, bạn nhớ hết! 🎉'}</p>${b.map(x=>`<p><b>${esc(x.id)}</b>: ${esc(x.mm)}</p>`).join('')}<div class='row' style='justify-content:center'><button class='btn' data-rs='1'>🔁 Làm lại</button>${b.length?`<button class='btn main' data-rv='1'>📖 Ôn các từ đã đánh dấu</button>`:''}</div></div>`;return}
+ const x=Qz.qs[Qz.i];L.innerHTML=`<div class='card'><div class='mut'>Câu ${Qz.i+1}/${Qz.qs.length}</div><h3>${esc(x.q)}</h3>${x.o.map((o,j)=>`<button class='btn' style='display:block;width:100%;margin:6px 0;text-align:left' data-o='${j}'>${esc(o)}</button>`).join('')}<div id='qfb'></div></div>`}
+function vr(){const q=$('#vs').value.toLowerCase(),t=$('#vt').value,w=vm==='words';
+ $('#vp').style.display=w?'':'none';$('#vt').style.display=w?'':'none';if(vm==='quiz')return qz();
+ const k={words:'w',idioms:'i',phrases:'p'}[vm],r=ITEMS.filter(x=>x.k===k&&(vlv==='all'||x.lv===vlv)&&(!vwk||weak[x.id])&&(!w||((t==='all'||x.tp===t)&&(fp==='all'||x.f[fp])))&&(!q||(x.id+x.m+x.ex).toLowerCase().includes(q)));
+ $('#vl').innerHTML=r.map(x=>`<div class='card ${done[x.id]?'learned':''}'><div class='w'><b>${esc(x.head)}</b><span><button class='chipb' data-sp='${esc(x.head)}'>🔊</button> <button class='chipb ${done[x.id]?'on':''}' data-id='${esc(x.id)}'>${done[x.id]?'✓ Đã thuộc':'Đánh dấu thuộc'}</button></span></div><div class='mut'>${LB[x.lv]} · ${x.tp?esc(x.tp)+' · ':''}${esc(x.m)}${weak[x.id]?' · 🔖 Cần ôn':''}</div>${w?`<div style='margin:8px 0'>${['n','v','adj','adv'].filter(p=>x.f[p]).map(p=>`<div class='${fp===p?'hi':''}'><span class='tag ${p}'>${POS[p]}</span>${esc(x.f[p])}</div>`).join('')}</div>`:''}<div class='mut'>💬 ${esc(x.ex)}</div></div>`).join('')||`<p class='mut'>Không tìm thấy mục nào.</p>`}
+const mark=()=>{$$('#vx [data-m]').forEach(b=>b.classList.toggle('on',b.dataset.m===vm));$$('#vx [data-l]').forEach(b=>b.classList.toggle('on',b.dataset.l===vlv));$('#vx [data-w]').classList.toggle('on',vwk)};
+$('#vocab .card').after(Object.assign(document.createElement('div'),{id:'vx',className:'card',innerHTML:`<div class='row'>${[['words','📚 Họ từ'],['idioms','💬 Idioms'],['phrases','🗣 Câu hay dùng'],['quiz','📝 Kiểm tra']].map(([m,n])=>`<button class='chipb' data-m='${m}'>${n}</button>`).join('')}</div><div class='row'>${[['all','Tất cả'],['e','🟢 Dễ'],['m','🟡 Vừa'],['h','🔴 Khó']].map(([l,n])=>`<button class='chipb' data-l='${l}'>${n}</button>`).join('')}<button class='chipb' data-w='1'>🔖 Chỉ từ cần ôn</button></div>`}));
+$('#vx').onclick=e=>{const d=e.target.dataset;if(d.m)vm=d.m;if(d.l)vlv=d.l;if(d.w)vwk=!vwk;if(d.m||d.l||d.w){Qz=null;mark();vr()}};
+$('#vl').onclick=e=>{const d=e.target.dataset;
+ if(d.sp)return say(d.sp,'uk');
+ if(d.id){done[d.id]=!done[d.id];if(done[d.id])delete weak[d.id];store.set('ib_done',done);store.set('ib_weak',weak);return vr()}
+ if(d.o!==undefined&&Qz&&!Qz.lock){const x=Qz.qs[Qz.i],ok=x.o[+d.o]===x.a;Qz.lock=1;if(ok)Qz.ok++;else{Qz.bad.push(x);weak[x.id]=true;store.set('ib_weak',weak)}e.target.style.background=ok?'#9be3b4':'#ffb3bd';e.target.style.color='#222';$('#qfb').innerHTML=(ok?'✅ Chính xác!':`❌ Đáp án đúng: <b>${esc(x.a)}</b>`)+`<div class='row'><button class='btn main' data-nx='1'>Tiếp →</button></div>`}
+ if(d.nx){Qz.i++;Qz.lock=0;qz()}
+ if(d.rs){Qz=null;qz()}
+ if(d.rv){vm=Qz.bad[0].k==='i'?'idioms':'words';vwk=true;Qz=null;mark();vr()}};
+mark();
+
+/* SPEAKING HINT */
+$('#sq').insertAdjacentHTML('afterend',`<div class='row'><button class='btn' id='shint'>💡 Mình chưa biết nói gì</button><button class='btn' id='smod'>🔊 Nghe câu trả lời mẫu</button></div><div class='out' id='shout'></div><div id='smout'></div>`);
+$('#shint').onclick=()=>ask(`Học viên IELTS Speaking người Việt (6.0 → 7.5) không biết nói gì với đề này.\nPart: ${$('#sp').value}\nĐề: ${$('#sq').textContent}\n\nHãy giúp bằng tiếng Việt (câu và cụm tiếng Anh kèm nghĩa ngắn), đúng định dạng:\n## Đề hỏi gì\n(giải thích 1-2 câu và hướng trả lời)\n## 4 ý bạn có thể nói\n(ý dễ nói, có thể bịa hợp lý, mỗi ý một dòng)\n## Từ vựng và cụm hữu ích\n(8 mục kèm nghĩa)\n## Câu mở đầu và câu nối\n(5 câu tiếng Anh dùng ngay được)\n## Dàn ý theo thời gian\n(Part 1: 2-3 câu; Part 2: 4 bước cho 2 phút; Part 3: ý kiến + lý do + ví dụ)\nCuối cùng nhắc học viên bấm nút nghe câu trả lời mẫu để nhại theo.`,$('#shout'),$('#shint'));
+$('#smod').onclick=()=>{const o=$('#smout');o.innerHTML='';model(o);o.querySelector('[data-g]').click()};
+$("#vs").oninput=vr;$("#vt").onchange=vr;vr();hist();draw();
+</script>
+</body>
+</html>
